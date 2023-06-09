@@ -5,3 +5,31 @@ ME Libraries is an initiative that allows library patrons from other parts of th
 == ME Libraries Instruction ==
 
 * [[Membership Requirements]]
+* [[Frequently Asked Questions]]
+* [[Circulation Procedures]]
+* [[Me Card procedures - issues identification]]
+* [[Alberta Library Regions]]
+* [[Library_prefix_list]]
+* [[Library Regions Map With List]]
+* [[AWB Meeting Minutes]]
+* [https://drive.google.com/a/sapl.ca/file/d/0B8ASNAh3hmfzaThCZGFRUHR3Ulk/view?usp=sharing City Code Lookup App (Mac)]
+* [https://drive.google.com/a/sapl.ca/file/d/0B8ASNAh3hmfzQU5Bc1dWSGdjcjA/view?usp=sharing City Code Lookup App (Windows)]
+
+== ME Libraries Promotional Material ==
+* [https://drive.google.com/file/d/0B6HZQVaN-v1Zc2tSWHhObk1VZGs/edit?usp=sharing ME Libraries Kit Guide]
+* [https://drive.google.com/file/d/0B6HZQVaN-v1ZckRpSHFjUWw3Q2M/edit?usp=sharing Public Event Plan]
+* [https://drive.google.com/file/d/0B6HZQVaN-v1ZZ1BNUE5yRk9IblE/edit?usp=sharing ME Libraries Media Advisory]
+* [https://drive.google.com/file/d/0B6HZQVaN-v1ZM21WV0R5LWlxZzg/edit?usp=sharing ME Libraries Media Release]
+* [https://drive.google.com/folderview?id=0B6HZQVaN-v1ZX2tYMGxJRElIVlk&usp=sharing ME Libraries Promotional Tools]
+* [https://www.youtube.com/watch?v=UEn9NsHP-1g&feature=youtu.be ME Libraries Video]
+* [[Show Me (what you have created)]]
+
+== IT Pages ==
+* [[Me Card user manual]]
+* [[ILS preparation for Me Card]]
+* [[Circulation_preparation_for_Me_Card | ME libraries circulation information]]
+* [[Node Contacts]] 
+* [[Alberta Place Names]]
+* [[FAQ]]
+* [[Extending the Metro server]]
+
