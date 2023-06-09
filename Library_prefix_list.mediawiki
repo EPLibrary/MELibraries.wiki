@@ -1,0 +1,418 @@
+
+<h3> Metro Library Prefix List </h3>
+<table cellpadding="4" cellspacing="4" border="1">
+<tr>
+  <td align="center"><strong>#</strong></td>
+  <td align="center"><strong>Metro  #</strong></td>
+  <td align="center"><strong>Prefix</strong></td>
+  <td><strong>Library</strong></td>
+  </tr>
+<tr>
+  <td align="center">1</td>
+  <td align="center">1</td>
+  <td align="center">21221</td>
+  <td>Edmonton Public Library</td>
+  </tr>
+<tr>
+  <td align="center">2</td>
+  <td align="center">2</td>
+  <td align="center">22222</td>
+  <td>St. Albert Public Library</td>
+  </tr>
+<tr>
+  <td align="center">3</td>
+  <td align="center">4</td>
+  <td align="center">21974</td>
+  <td>Strathcona County Library &amp; Fort Saskatchewan Public Library</td>
+  </tr>
+<tr>
+  <td align="center">4</td>
+  <td align="center">4</td>
+  <td align="center">23877</td>
+  <td>Strathcona County Library &amp; Fort Saskatchewan Public Library</td>
+  </tr>
+<tr>
+  <td align="center">5</td>
+  <td align="center">1</td>
+  <td align="center">101</td>
+  <td>Edmonton Public Library</td>
+  </tr>
+<tr>
+  <td align="center">6</td>
+  <td align="center">1</td>
+  <td align="center">132</td>
+  <td>Edmonton Public Library</td>
+  </tr>
+<tr>
+  <td align="center">7</td>
+  <td align="center">5</td>
+  <td align="center">21000</td>
+  <td>Parkland Regional Library</td>
+  </tr>
+<tr>
+  <td align="center">8</td>
+  <td align="center">6</td>
+  <td align="center">25021</td>
+  <td>Shortgrass Library System</td>
+  </tr>
+<tr>
+  <td align="center">9</td>
+  <td align="center">7</td>
+  <td align="center">29065</td>
+  <td>Calgary Public Library</td>
+  </tr>
+<tr>
+  <td align="center">10</td>
+  <td align="center">8</td>
+  <td align="center">21817</td>
+  <td>Chinook Arch Regional Library System</td>
+  </tr>
+<tr>
+  <td align="center">11</td>
+  <td align="center">9</td>
+  <td align="center">25555</td>
+  <td>Fort McMurray Public Library</td>
+  </tr>
+<tr>
+  <td align="center">12</td>
+  <td align="center">10</td>
+  <td align="center">00000</td>
+  <td>Red Deer Public Library</td>
+  </tr>
+<tr>
+  <td align="center">13</td>
+  <td align="center">1</td>
+  <td align="center">151</td>
+  <td>Edmonton Public Library (L-Pass students)</td>
+  </tr>
+<tr>
+  <td align="center">14</td>
+  <td align="center">11</td>
+  <td align="center">20101</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">15</td>
+  <td align="center">11</td>
+  <td align="center">20102</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">16</td>
+  <td align="center">11</td>
+  <td align="center">20103</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">17</td>
+  <td align="center">11</td>
+  <td align="center">20104</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">18</td>
+  <td align="center">11</td>
+  <td align="center">20106</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">19</td>
+  <td align="center">11</td>
+  <td align="center">20107</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">20</td>
+  <td align="center">11</td>
+  <td align="center">20108</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">21</td>
+  <td align="center">11</td>
+  <td align="center">20109</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">22</td>
+  <td align="center">11</td>
+  <td align="center">20110</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">23</td>
+  <td align="center">11</td>
+  <td align="center">20111</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">24</td>
+  <td align="center">11</td>
+  <td align="center">20112</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">25</td>
+  <td align="center">11</td>
+  <td align="center">20113</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">26</td>
+  <td align="center">11</td>
+  <td align="center">20115</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">27</td>
+  <td align="center">11</td>
+  <td align="center">20116</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">28</td>
+  <td align="center">11</td>
+  <td align="center">20117</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">29</td>
+  <td align="center">11</td>
+  <td align="center">20118</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">30</td>
+  <td align="center">11</td>
+  <td align="center">20119</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">31</td>
+  <td align="center">11</td>
+  <td align="center">20120</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">32</td>
+  <td align="center">11</td>
+  <td align="center">20121</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">33</td>
+  <td align="center">11</td>
+  <td align="center">20122</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">34</td>
+  <td align="center">11</td>
+  <td align="center">20124</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">35</td>
+  <td align="center">11</td>
+  <td align="center">20125</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">36</td>
+  <td align="center">11</td>
+  <td align="center">20126</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">37</td>
+  <td align="center">11</td>
+  <td align="center">20127</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">38</td>
+  <td align="center">11</td>
+  <td align="center">20128</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">39</td>
+  <td align="center">11</td>
+  <td align="center">20129</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">40</td>
+  <td align="center">11</td>
+  <td align="center">20130</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">41</td>
+  <td align="center">11</td>
+  <td align="center">20131</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">42</td>
+  <td align="center">11</td>
+  <td align="center">20132</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">43</td>
+  <td align="center">11</td>
+  <td align="center">20133</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">44</td>
+  <td align="center">11</td>
+  <td align="center">20134</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">45</td>
+  <td align="center">11</td>
+  <td align="center">20135</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">46</td>
+  <td align="center">11</td>
+  <td align="center">20136</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">47</td>
+  <td align="center">11</td>
+  <td align="center">20137</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">48</td>
+  <td align="center">11</td>
+  <td align="center">20139</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">49</td>
+  <td align="center">11</td>
+  <td align="center">20142</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">50</td>
+  <td align="center">11</td>
+  <td align="center">20143</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">51</td>
+  <td align="center">11</td>
+  <td align="center">20144</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">52</td>
+  <td align="center">11</td>
+  <td align="center">20145</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">53</td>
+  <td align="center">11</td>
+  <td align="center">20150</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">54</td>
+  <td align="center">11</td>
+  <td align="center">20160</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">55</td>
+  <td align="center">11</td>
+  <td align="center">20236</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">56</td>
+  <td align="center">11</td>
+  <td align="center">20247</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">57</td>
+  <td align="center">11</td>
+  <td align="center">22407</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">58</td>
+  <td align="center">11</td>
+  <td align="center">22825</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">59</td>
+  <td align="center">11</td>
+  <td align="center">29335</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">60</td>
+  <td align="center">11</td>
+  <td align="center">20080</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">61</td>
+  <td align="center">11</td>
+  <td align="center">20400</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">62</td>
+  <td align="center">11</td>
+  <td align="center">20414</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">63</td>
+  <td align="center">11</td>
+  <td align="center">20415</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">64</td>
+  <td align="center">11</td>
+  <td align="center">20419</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">65</td>
+  <td align="center">11</td>
+  <td align="center">20424</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">66</td>
+  <td align="center">11</td>
+  <td align="center">20430</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">67</td>
+  <td align="center">11</td>
+  <td align="center">20800</td>
+  <td>TRAC</td>
+  </tr>
+<tr>
+  <td align="center">68</td>
+  <td align="center">11</td>
+  <td align="center">21202</td>
+  <td>TRAC</td>
+  </tr>
+</table>
