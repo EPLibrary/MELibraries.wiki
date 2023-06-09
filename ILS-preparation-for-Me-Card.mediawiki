@@ -80,7 +80,9 @@ The <code>tbl</code> file is a little more tricky. The following lines are added
 or phone may require
  ADDRESS_TYPE|PHONE|PHONE|
 Note that on your system CITY/STATE may appear on a different line like line three viewing as it is listed in WorkFlows, then you need to change the CITY/STATE to LINE_THREE instead. This goes for the other address fields as well. These address codes must live in selected entries list in  the UserA1-FU settings in User Address 1 config table in Workflows.<br/>
-[[File:wf_user_address_1.jpg|450px]]<br/>
+
+![675px-Wf_user_address_1](https://github.com/EPLibrary/MELibraries/assets/63022041/d91eac05-56b4-4660-a55b-69a71e687d50)
+
 Changes to these tables does not require restart of services.
 
  ADDRESS_TYPE|LINE_ONE|STREET|
