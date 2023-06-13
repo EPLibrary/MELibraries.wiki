@@ -1,0 +1,42 @@
+
+== Contact information ==
+
+=== Site project manager ===
+Kathleen Troppmann ktroppmann(at)sapl.ca<br/>
+780-459-1537 
+
+=== Circ Point of contact ===
+Kathleen Troppmann ktroppmann(at)sapl.ca<br/>
+780-459-1537<br/>
+
+=== Technical point of contact ===
+Trevor Tye ttye(at)sapl.ca<br/>
+780-459-1534
+
+== Location ==
+=== Address ===
+5 St. Anne Street<br/> 
+St. Albert AB<br/> 
+T8N 3Z9<br/>
+780-459-1537 <br/>
+
+=== GPS coordinates ===
+latitude: 53.633195<br/>
+longitude: -113.627853
+
+== ILS ==
+ILS: Horizon and SIP2<br/>
+Metro Port: 2004<br/>
+SIP: 64.42.209.102:6007<br/>
+
+== Patron types ==
+
+===Test patrons===
+PIN (common for all): <br/>
+* Patron in good standing barcode: 
+* Suspended patron barcode: 
+* Patron whose account has expired: 
+* Non-resident patron: 
+* Juvenile patron: 
+* LOSTCARD patron: 
+* Lifetime member:
