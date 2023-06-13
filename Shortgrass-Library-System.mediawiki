@@ -1,0 +1,57 @@
+
+== Contact information ==
+
+=== Site project manager ===
+Aaron<br/>
+Aaron(at)shortgrass.ca<br/>
+Ph: (403) 529-0550 ext. 102<br/>
+Toll free: 1-866-529-0550 ext. 102<br/>
+
+=== Circ point of contact ===
+Phyllis Worrall<br/ >
+phyllis(at)shortgrass.ca<br/>
+Ph: (403) 529-0550 ext. 104<br/>
+Toll free: 1-866-529-0550 ext. 104<br/>
+
+=== Technical point of contact ===
+TBD<br/>
+TBD<br/>
+Ph: (403) 529-0550 ext. 102<br/>
+Toll free: 1-866-529-0550 ext. 102<br/>
+
+== Location ==
+=== Address ===
+2375 - 10th Ave. SE<br/>
+Medicine Hat, Alberta<br/>
+T1A 8G2<br/>
+Our phone is 403-529-0550<br/>
+Our after hours phone is 403-957-0702<br/>
+Policy URL:http://shortgrass.ca/our-public-libraries<br/>
+Library URL:http://www.shortgrass.ca<br/>
+Library OPAC:http://shortgrass.bibliocommons.com<br/>
+General Email: support(at)shortgrass.ca<br/>
+Patron card prefix: 25021<br/>
+
+=== GPS coordinates ===
+50.017295, -110.709296
+
+== ILS ==
+OS Version: Linux 2.6.18-371.1.2.el5 x86 64<br/>
+Distribution Version: Red Hat Enterprise Linux Server release 5.10 (Tikanga)<br/>
+ILS Version: SirsiDynix Symphony 3.4.1.1.GA<br/>
+ILS: Symphony and SIP2<br/>
+Metro Port: 72.2.17.229:2004<br/>
+SIP Host: 72.2.17.148:6056<br/>
+
+== Patron types ==
+
+===Test patrons===
+PIN (common for all): 1861<br/>
+* Patron in good standing barcode: 25021000719291
+* Suspended patron barcode: 25021000719309
+* Patron whose account has expired: 25021000719317
+* Non-resident patron: 25021000719325
+* Juvenile patron: 25021000719333
+* Lost card patron: 25021048151623
+* Lifetime member: 25021000719292
+* Family membership (adult): 25021001659893
