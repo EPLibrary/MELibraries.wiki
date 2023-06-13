@@ -1,0 +1,57 @@
+== Contact information ==
+
+=== Site project manager ===
+
+=== Circ Point of contact ===
+
+=== Technical point of contact ===
+Stephanie Thero sthero(at)yrl.ab.ca
+phone: 780-962-2003, ext. 224<br/>
+Rob Tuininga
+phone: 780-962-2003, ext. 262<br/>
+
+== Location ==
+=== Address ===
+Yellowhead Regional Library<br/>
+433 King Street<br/>
+Spruce Grove, AB<br/> 
+T7X 3B4<br/>
+T: 780.962.2003.x224<br/>
+
+=== GPS coordinates ===
+latitude: 53.546263<br/>
+longitude: -113.901004
+
+
+== ILS ==
+OS Version: <br/>
+Distribution Version: <br/>
+ILS Version: Polaris 4.1.670 Build 670<br/>
+ILS: PAPI and SIP2<br/>
+207.167.28.31<br/>
+Metro Port: 207.167.28.31:2004<br/>
+SIP Host: xx.xx.xx.xx:6197<br/>
+
+
+==Test patrons==
+PIN: 2003
+{| border="1" class="wikitable sortable"
+|+
+! ID ||Patron Code||Comment
+|-
+|29335002291042|| 17|| Patron in good standing
+|-
+|29335002201082|| 25|| reciprocal patron
+|-
+|29335002624986|| 12, 26|| Local library use only
+|-
+|29335002093927|| 26|| Non-system??
+|-
+|29335002093893|| 20|| TAL
+|-
+|29335002093893|| 9, 19, 22|| Juvenile, student, youth
+|-
+|29335002201306|| PX comment field|| Expired
+|-
+|29335002093919|| ??|| Suspended
+|}
