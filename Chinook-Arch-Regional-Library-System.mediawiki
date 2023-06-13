@@ -1,0 +1,52 @@
+
+== Contact information ==
+
+=== Site project manager ===
+Trevor Haugen<br/>
+thaugen(at)chinookarch.ca<br/>
+Ph: 403-380-1522<br/>
+
+=== Circ point of contact ===
+Pat Wauters<br/ >
+pwauters(at)chinookarch.ca<br/>
+Ph: 403-380-1515<br/>
+
+=== Technical point of contact ===
+John Buckmaster<br/>
+Ph: 1-866-941-5242<br/>
+jbuckmaster(at)chinookarch.ca<br/>
+Trevor Haugen<br/>
+thaugen(at)chinookarch.ca<br/>
+Ph: 403-380-1522<br/>
+
+== Location ==
+=== Address ===
+Street<br/>
+City, Alberta<br/>
+PCode<br/>
+403-529-0550<br/>
+Policy URL:<br/>
+Library URL:<br/>
+
+=== GPS coordinates ===
+
+
+== ILS ==
+OS Version: Linux 2.6.18-371.1.2.el5 x86 64<br/>
+Distribution Version: Red Hat Enterprise Linux Server release 5.10 (Tikanga)<br/>
+ILS Version: SirsiDynix Symphony 3.4.1.1.GA<br/>
+ILS: Symphony and SIP2<br/>
+Metro Port: 72.2.17.154:2004<br/>
+SIP Host: 72.2.17.145:6003 (external) 192.168.128.26:6003(internal)<br/>
+Patron card prefix: 21817<br/>
+
+== Patron types ==
+
+===Test patrons===
+PIN (common for all):81354<br/>
+Patron in good standing barcode: 21817002446849<br/>
+Suspended patron barcode: 21817002446906<br/>
+Patron whose account has expired: 21817002446963<br/>
+Non-resident patron: 21817002447086<br/>
+Juvenile patron: 21817002447029<br/>
+LOSTCARD patron: 21817002446781<br/>
