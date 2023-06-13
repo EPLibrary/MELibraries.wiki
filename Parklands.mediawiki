@@ -1,0 +1,54 @@
+
+== Contact information ==
+
+=== Site project manager ===
+
+=== Circ point of contact ===
+Lauralee Gilmore lgilmore(at)prl.ab.ca 403-782-3850
+
+=== Technical point of contact ===
+Marquita Bevans mbevans(at)prl.ab.ca
+403-782-3850
+
+== Location ==
+=== Address ===
+Parkland Regional Library<br/>
+5404-56 Avenue, Lacombe<br/>
+AB T4L 1G1<br/>
+Phone: 403-782-3850
+Fax: 403-782-4650
+http://www.prl.ab.ca/
+
+=== GPS coordinates ===
+
+
+== ILS ==
+ILS: Horizon and SIP2<br/>
+Metro Port: 2004<br/>
+SIP Host: hzsip01.prl.ab.ca:6007<br/>
+Patron card prefix: 21000
+
+== Patron types ==
+
+===Test patrons===
+PIN: 1234
+{| border="1" class="wikitable sortable"
+|+
+! ID ||BType||Comment
+|-
+|21000005874370|| sus|| Suspended
+|-
+|21000005874362||  rj|| Junvenile
+|-
+|21000005874354|| inst|| Institutional
+|-
+|21000005874347|| nr|| Non-resident
+|-
+|21000005874339|| re|| Reciprocal
+|-
+|21000005874321|| tal|| TAL Reciprocal
+|-
+|21000005874313|| ra|| expired
+|-
+|21000005874305|| ra|| Good Standing
+|}
