@@ -1,0 +1,41 @@
+
+== Contact information ==
+
+=== Site project manager ===
+Steve Till-Rogers steve.till-rogers(at)epl.ca
+
+=== Circ Point of contact ===
+Marquita Bevans marquita.bevans(at)epl.ca
+
+=== Technical point of contact ===
+Andrew Nisbet andrew.nisbet(at)epl.ca
+
+== Location ==
+=== Address ===
+Stanley A. Milner Library<br/>
+7 Sir Winston Churchill Square<br/>
+Edmonton, AB, Canada<br/>
+T5J 2V4<br/>
+(780) 496-7000
+
+=== GPS coordinates ===
+Latitude: 53.543235<br/>
+Longitude: -113.490009<br/>
+
+== ILS ==
+
+ILS: Symphony and SIP2<br/>
+Metro Port: 2004<br/>
+Patron Card Prefix: 21221, 10112 - LPass
+
+===Test patrons===
+PIN (common for all): <br/>
+* Partner bar code (U of A): 1011120112012
+* Partner bar code (MacEwan): 1320001738070 
+* Bogus Patron in good standing barcode: 21221012345678
+* Patron in good standing barcode: 21221020902471
+* Suspended patron barcode: 
+* Patron whose account has expired: 
+* Non-resident patron: 
+* Juvenile patron: 
+* LOSTCARD patron:
