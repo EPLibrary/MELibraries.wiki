@@ -1,0 +1,52 @@
+
+== Contact information ==
+
+=== Site project manager ===
+<br/>
+<br/>
+Ph: <br/>
+
+=== Circ point of contact ===
+<br/ >
+<br/>
+<br/>
+
+=== Technical point of contact ===
+<br/> Carlos Moran
+<br/>
+<br/>
+
+== Location ==
+=== Address ===
+<br/>
+<br/>
+<br/>
+Our phone is <br/>
+Our after hours phone is <br/>
+Policy URL:http://<br/>
+Library URL:http://<br/>
+Library OPAC:http://<br/>
+General Email: <br/>
+Patron card prefix: 25555<br/>
+
+=== GPS coordinates ===
+
+== ILS ==
+OS Version: Windows<br/>
+Distribution Version: <br/>
+ILS Version: SirsiDynix Horizon<br/>
+ILS: Horizon and SIP2<br/>
+Metro Port: 207.34.95.174:2004<br/>
+SIP Host: 207.34.95.174:7001<br/>
+
+== Patron types ==
+
+===Test patrons===
+PIN (common for all): 7877<br/>
+* Patron in good standing barcode: 25555000907877  
+* Suspended patron barcode: 25555000907570  
+* Patron whose account has expired: 25555000907778
+* Non-resident patron: 25555000851067
+* Juvenile patron: 25555000851166
+* Lost card patron: 25555000907679
+* Lifetime member: N/A
