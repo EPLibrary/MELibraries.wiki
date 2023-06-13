@@ -5,7 +5,7 @@ This properties file tells the ME server where the canonical list of place names
     <comment>
             Regional place name XML property-getting configuration.
     </comment>
-    <entry key="url">http://wiki.melibraries.ca/citycodes.xml</entry>
+    <entry key="url">https://melibraries.ca/city_codes_ab/citycodes.xml</entry>
     <entry key="port">80</entry>
     <entry key="refresh">always</entry> // other value is '''never''' to preserve your current local list.
  </properties>
