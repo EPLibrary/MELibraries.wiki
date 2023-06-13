@@ -1,0 +1,48 @@
+
+== Contact information ==
+
+=== Site project manager ===
+
+=== Circ Point of contact ===
+
+=== Technical point of contact ===
+Sharon Nuttycombe snuttycombe(at)sclibrary.ab.ca
+780-410-8620<br/>
+Jody Anderson janderson(at)sclibrary.ab.ca 
+780-410-8605<br/>
+Trevor Tye ttye(at)sapl.ca<br/>
+780-459-1534
+
+== Location ==
+=== Address ===
+Strathcona County Library<br/>
+401 Festival Lane<br/>
+Sherwood Park, AB<br/>
+Canada<br/>T8A 5P7<br/>
+780-459-1537 <br/>
+
+=== GPS coordinates ===
+latitude: 53.526439<br/>
+longitude: -113.298371
+
+== ILS ==
+OS Version: Linux Windows ?<br/>
+Distribution Version: <br/>
+ILS Version: Horizon<br/>
+ILS: Symphony and SIP2<br/>
+Metro Port: 64.42.209.102:2005<br/>
+SIP Host: 64.42.210.161:56001 (new IP) 184.69.229.122:56001<br/>
+Patron card prefix Ft. Sask:   23877<br/>
+Patron card prefix Strathcona: 21974<br/>
+
+== Patron types ==
+
+===Test patrons===
+PIN (common for all): <br/>
+* Patron in good standing barcode: 
+* Suspended patron barcode: 
+* Patron whose account has expired: 
+* Non-resident patron: 
+* Juvenile patron: 
+* LOSTCARD patron: 
+* Lifetime member:
