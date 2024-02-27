@@ -1,10 +1,10 @@
 [melibraries.ca](https://melibraries.ca) is the user-facing website that is used by users of most Albertas libraries to log in and register themselves with other libraries so that their account will be able to use resources at the other library systems.
 
-In 2024, the webserver hosting this website was upgraded to an Ubuntu 22.04 webserver running Apache and PHP 8.1 called epl-me-prd.epl.ca.
+In 2024, the webserver hosting this website was upgraded to an Ubuntu 22.04 webserver running Apache and PHP 8.1 called `epl-me-prd.epl.ca`.
 
-Additionally, there is a development webserver called epl-me-dev.epl.ca that can be used for testing and development. Each server also hosts the melibraries MySQL database (it's called melibraries-dev on the development server, to avoid confusion when working on them).
+Additionally, there is a development webserver called `epl-me-dev.epl.ca` that can be used for testing and development. Each server also hosts the `melibraries` MySQL database (it's called `melibraries-dev` on the development server, to avoid confusion when working on them).
 
-The on epl-me-prd, the website project is located in the `/var/www/melibraries.ca` folder, and the webroot is the `public/` folder within the project.
+The on `epl-me-prd`, the website project is located in the `/var/www/melibraries.ca` folder, and the webroot is the `public/` folder within the project.
 
 Here is the working Apache2 configuration for the website, located in the `/etc/apache2/sites-available/melibraries.ca.conf` file.
 ```
