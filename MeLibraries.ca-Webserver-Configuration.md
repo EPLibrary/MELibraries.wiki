@@ -1,4 +1,4 @@
-[melibraries.ca](https://melibraries.ca) is the user-facing website that is used by users of an Alberta library to log in and register themselves with other libraries so that their library account will be able to use resources at the other library systems.
+[melibraries.ca](https://melibraries.ca) is the user-facing website that is used by users of most Albertas libraries to log in and register themselves with other libraries so that their library account will be able to use resources at the other library systems.
 
 In 2024, the webserver hosting this website was upgraded to an Ubuntu 22.04 webserver running Apache and PHP 8.1 called epl-me-prd.epl.ca.
 
