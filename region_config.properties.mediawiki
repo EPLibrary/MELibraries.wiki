@@ -1,4 +1,5 @@
 This properties file tells the ME server where the canonical list of place names can be found.
+```xml
  <?xml version="1.0" encoding="UTF-8"?>
  <!DOCTYPE properties SYSTEM "http://java.sun.com/dtd/properties.dtd">
  <properties>
@@ -9,4 +10,5 @@ This properties file tells the ME server where the canonical list of place names
     <entry key="port">80</entry>
     <entry key="refresh">always</entry> // other value is '''never''' to preserve your current local list.
  </properties>
-Once specified, the ME server will create a `region.properties` file in your configuration directory.
+```
+Once specified, the ME server will create a ```region.properties``` file in your configuration directory.
