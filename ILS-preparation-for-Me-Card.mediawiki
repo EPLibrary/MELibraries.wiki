@@ -114,7 +114,7 @@ Config files fall into two classes; checked and unchecked.
 
 must include values in all the fields, and the name of the field must be spelled correctly. There are templates for these files. 
 
-==== [[environment.properties]] ====
+=== environment.properties ===
  
 Contains key information like API key of the authorized website, user name etc.
 The library code is an UPPER case 3-character code for your library which will be assigned to you. MeCardPolicy.java uses a factory method to determine how to compute customer eligibility. If this is not set correctly you will either get anUnsupportedLibraryException if there is not LIBPolicy.java file that extends MeCardPolicy.java, or your customer will get a message saying there is a problem with their account, please contact your home library. This occurs because you might be testing the customer from St. Albert against EPL policies.
@@ -128,11 +128,43 @@ The following are currently available protocol types:
 # polaris-api
 # polaris-sql
 
+==== Example ====
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE properties SYSTEM "http://java.sun.com/dtd/properties.dtd">
+<properties>
+    <comment>
+        Library settings.
+    </comment>
+    <entry key="library-code">Library 4-character ID (like WBRL)</entry>
+    <entry key="api-key">some_secret_API_key</entry>
+    <entry key="debug">true</entry>
+    <entry key="status-protocol">sip2</entry>
+    <entry key="get-protocol">sip2</entry>
+    <entry key="exists-protocol">sip2</entry>
+    <entry key="update-protocol">polaris-api</entry>
+    <entry key="create-protocol">polaris-api</entry>
+    <entry key="user-name">sirsi</entry>
+    <entry key="password">[unset password]</entry>
+    <entry key="date-format">yyyy-MM-dd</entry> <!-- yyyy-MM-dd'T'HH:mm:ss -->
+    <entry key="metro-port">2004</entry>
+    <entry key="non-resident-types">ill, inter, mnra, mnrsen, mrecip, nra, nrj, nrsen, nrya, RecipJ, RecipYA, tal</entry>
+    <entry key="reciprocal-types">recip</entry>
+    <entry key="juvenile-types">nrj, nrya, rj, rya, metroYA, metroJ, RecipJ, RecipYA</entry>
+    <entry key="fail-goodstanding-sentinel">barred</entry>
+    <entry key="lost-card-sentinel">LOSTCARD</entry>
+    <entry key="ils-type">POLARIS</entry>
+    <entry key="password-max-length">10</entry>
+    <entry key="password-min-length">3</entry>
+    <entry key="allowed-password-characters">thias eloH12345678</entry>
+</properties>
+```
+
 === bimport.properties ===
 
 Horizon users only, provides configuration information used to create the bat, header and data files used with BImport.
 
-==== Bimport Example ====
+==== Example ====
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE properties SYSTEM "http://java.sun.com/dtd/properties.dtd">
