@@ -128,11 +128,11 @@ The following are currently available protocol types:
 # polaris-api
 # polaris-sql
 
-### bimport.properties
+=== bimport.properties ===
 
 Horizon users only, provides configuration information used to create the bat, header and data files used with BImport.
 
-#### Bimport Example
+==== Bimport Example ====
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE properties SYSTEM "http://java.sun.com/dtd/properties.dtd">
@@ -156,7 +156,7 @@ Horizon users only, provides configuration information used to create the bat, h
 </properties>
 ```
 
-==== [[symphony.properties]] ====
+=== symphony.properties ===
  
 Symphony users only, contains information applied by default when creating a user, like their profile. There is one unchecked value for ssh which takes a value of <user_name>@<server_name>. Alternatively, some sites that have connection issues, or ssh key issues can use the more flexible and more verbose load script called <code>loaduser.sh</code>. This file can be found in the <code>$ME_HOME/unix</code> directory (contact anisbet@epl.ca if you would like to pursue this option.
 
@@ -169,8 +169,27 @@ $ ./loaduser.sh 21221012345678.flat UPDATE # or CREATE if that's what you're try
 </pre>
 
 [[loaduser log contents | The loaduser.sh writes it contents to loaduser.log, whose contents look something like this]].
+==== Example ====
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE properties SYSTEM "http://java.sun.com/dtd/properties.dtd">
+<properties>
+    <comment>Default creation policies for loadflatuser on Symphony (ssh tag optional)</comment>
+    <entry key="load-dir">.</entry>
+    <entry key="ssh">[user]@[someserver.com]</entry>
+    <entry key="USER_LIBRARY">EPLMNA</entry>
+    <entry key="USER_PROFILE">EPL-METRO</entry>
+    <entry key="USER_PREF_LANG">ENGLISH</entry>
+    <entry key="USER_STATUS">OK</entry>
+    <entry key="USER_ROUTING_FLAG">Y</entry>
+    <entry key="USER_CHG_HIST_RULE">ALLCHARGES</entry>
+    <entry key="USER_ACCESS">PUBLIC</entry>
+    <entry key="USER_ENVIRONMENT">PUBLIC</entry>
+    <entry key="USER_CATEGORY2">ADULT</entry>
+</properties>
+```
 
-==== [[debug.properties]] ====
+=== debug.properties ===
 
 contains canned results for testing the service. The results are JSON formatted. This file is helpful if you need to trouble shoot connectivity to the metro server. It is also an excellent way to respond to requests during an ILS outage -- either planned or unplanned.
 
