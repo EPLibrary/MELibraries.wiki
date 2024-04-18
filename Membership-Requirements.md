@@ -1,17 +1,14 @@
-To be able to register at melibraries.ca your patron must:
-1) Have a library user id and PIN available at time of registration.
-2) Be 18 years of age or older to use the web sited. Juvenile members can still register but it has to be done in person when accompanied by a guardian.
-3) Have a first and last name.
-4) Must have a complete address including:
-1. Street Address
-> Street address
-  1) Street address
-# City
-# Province
-# Postal code
-# Be a member in good standing at his/her home library.
-# Have a valid email address.
-# Not be a reciprocal member at his/her home library.
-# Not have non-resident membership status at his/her home library.
+Any library customer that meets the following criteria can use ME Libraries as mandated by the government of Alberta's Public Library's Services Branch, which supports the ME Libraries network for all Albertans. 
 
-Note to libraries: the government of Alberta pays for the development and maintenance of ME Libraries for all Albertans. Their mandate is to provide service to the public with 
+1) Have a library user id and PIN available at time of registration.
+1) Be 18 years of age or older to use the web sited. Juvenile members can still register but it has to be done in person when accompanied by a guardian.
+1) Have a first and last name.
+1) Must have a complete address including:
+    1) Street Address
+    1) City
+    1) Province
+    1) Postal code
+    1) Valid email address
+1) Be a member in good standing at his/her home library.
+1) Not be a reciprocal member at his/her home library.
+1) Not have non-resident membership status at his/her home library.
