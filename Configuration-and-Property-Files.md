@@ -1,7 +1,17 @@
 Each file must include key value pairs in the example, and the name of the field must be spelled correctly. There are templates for these files in the **example** sections. 
 
-### Table of Contents
+### Table of Contents for Properties Files
 * [environment](#environmentproperties)
+* [bimport](#bimportproperties)
+* [symphony](#symphonyproperties)
+* [debug](#debugproperties)
+* [sip](#sipproperties)
+* [message](#messageproperties)
+* [polaris](#polarisproperties)
+* [polaris_sql](#polarissqlproperties)
+* [papi](#papiproperties)
+* [sysvar](#sysvarproperties)
+* [city_st](#citystproperties)
 
 # environment.properties 
  
