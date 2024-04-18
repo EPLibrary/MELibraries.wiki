@@ -31,6 +31,6 @@ ME Libraries is an initiative that allows library patrons from other parts of th
 * [[Circulation_preparation_for_Me_Card | ME libraries circulation information]]
 * [[Node Contacts]] 
 * [[Alberta Place Names]]
-* [FAQ https://github.com/EPLibrary/MELibraries/wiki/Troubleshooting-Me-Card]
+* [https://github.com/EPLibrary/MELibraries/wiki/Troubleshooting-Me-Card FAQ]
 * [[Extending the Metro server]]
 
