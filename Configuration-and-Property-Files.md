@@ -1,20 +1,18 @@
-= '''Checked config files''' =
+Each file must include key value pairs in the example, and the name of the field must be spelled correctly. There are templates for these files in the **example ** sections. 
 
-must include values in all the fields, and the name of the field must be spelled correctly. There are templates for these files. 
-
-== environment.properties ==
+# environment.properties 
  
 Contains key information like API key of the authorized website, user name etc.
 The library code is an UPPER case 3-character code for your library which will be assigned to you. MeCardPolicy.java uses a factory method to determine how to compute customer eligibility. If this is not set correctly you will either get anUnsupportedLibraryException if there is not LIBPolicy.java file that extends MeCardPolicy.java, or your customer will get a message saying there is a problem with their account, please contact your home library. This occurs because you might be testing the customer from St. Albert against EPL policies.
 The API key should never be changed unless all the valid participating libraries agree to change it. This key is sent by a valid web site (melibraries.ca) to prove they are a legitimate consumer of customer information.
 The date format setting is only used by BImport to correctly format ANSI dates to the system set date format. The field is mandatory.
 The following are currently available protocol types:
-# symphony-api 
-# sip2
-# bimport
-# dummy
-# polaris-api
-# polaris-sql
+1) symphony-api 
+2) sip2
+3) bimport
+4) dummy
+5) polaris-api
+6) polaris-sql
 
 === Example ===
 ```xml
