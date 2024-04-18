@@ -302,7 +302,9 @@ Used by Horizon users only, provides site specific city codes used when creating
 ```
 
 # region_config.properties
-This file tells the ME server where to get the canonical list of place names. Every time the ME server is restarted the canonical list is referenced and a local copy is cached in your configuration directory. You can stop the server from replacing the cached copy ('''but why would you?''') by setting the '''refresh''' entry to '''never''' (but you won't do that will you?).
+This properties file is auto-generated from the canonical list which can be found at [https://melibraries.ca/city_codes_ab/citycodes.xml](https://melibraries.ca/city_codes_ab/citycodes.xml).
+
+The Metro server automatically downloads this file periodically. This is controlled by the `region_config.properties` file that contains entries for the URL to a canonical list of ALberta place names. To force the list to refresh delete or rename `region.properties` and make sure the setting `refresh` is set to `always` and not `never` in the `region_config.properties` file. A new file will be generated when a create or update customer request is made.
 
 ## Example
 ```xml
