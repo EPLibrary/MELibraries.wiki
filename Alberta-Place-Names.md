@@ -15,4 +15,4 @@ Phone: 780-427-2225 Fax: 780-420-1016
 E-mail: lgs.update@gov.ab.ca   
 XML File [citycodes.xml](https://melibraries.ca/city_codes_ab/citycodes.xml)
 
-Updated July 8, 2015   
+Updated April 18, 2024   
