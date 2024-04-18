@@ -1,5 +1,8 @@
 Each file must include key value pairs in the example, and the name of the field must be spelled correctly. There are templates for these files in the **example** sections. 
 
+### Table of Contents
+* [environment](#environmentproperties)
+
 # environment.properties 
  
 Contains key information like API key of the authorized website, user name etc.
