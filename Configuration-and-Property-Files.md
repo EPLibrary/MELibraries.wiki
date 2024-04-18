@@ -1,4 +1,4 @@
-Each file must include key value pairs in the example, and the name of the field must be spelled correctly. There are templates for these files in the **example ** sections. 
+Each file must include key value pairs in the example, and the name of the field must be spelled correctly. There are templates for these files in the **example** sections. 
 
 # environment.properties 
  
