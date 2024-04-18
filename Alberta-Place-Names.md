@@ -13,6 +13,6 @@ Municipal Services Branch<br/>
 10155 - 102 Street Edmonton, Alberta T5J 4L4<br/>
 Phone: 780-427-2225 Fax: 780-420-1016<br/>
 E-mail: lgs.update@gov.ab.ca<br/>
-XML File [https://melibraries.ca/citycodes.xml citycodes.xml](https://melibraries.ca/citycodes.xml citycodes.xml)
+XML File [citycodes.xml](https://melibraries.ca/city_codes_ab/citycodes.xml)
 <br/>
 Updated July 8, 2015<br/>
