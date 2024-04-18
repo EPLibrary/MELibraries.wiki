@@ -9,7 +9,7 @@ Welcome to me libraries!
 ** [[Me Card circulation installation notes]]
 * [[ILS preparation for Me Card]]
 * [[Metro server installation]]
-** [[Metro Server Configuration - properties files]]
+** [[Configuration and Property Files]]
 ** [[Me Card Maintenance]]
 * [[Troubleshooting Me Card]]
 
