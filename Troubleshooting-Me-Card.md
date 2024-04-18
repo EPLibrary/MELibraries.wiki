@@ -28,6 +28,6 @@ If symptoms persist contact product support (See getting help).
 # We have had several ME online registrations fail due to unknown city codes. What's going on?
 There are two times this may be an issue.
 1) The customer's address includes a city, town, or hamlet name that is not recognized as an official place name. 
-    1) The fix is either change or correct their address to use a valid Alberta place name to a valid place name.
+    1) The fix is either change or correct their address to use a valid Alberta place name.
     2) Request the Alberta place name be added to the [canonical list of place names](https://melibraries.ca/city_codes_ab/citycodes.xml). You can do this by contacting andrew.nisbet (@) epl.ca.
-2) The Horizon ILS does not have a nemonic code for the city saved in the `city_st.properties` file. Once a code is entered into your `city_st.properties` file, the customer can then be reloaded.
+2) The **Horizon** ILS does not have a nemonic code for the city saved in the `city_st.properties` file. Once a code is entered into your `city_st.properties` file, the customer can then be reloaded.
