@@ -27,6 +27,7 @@ ME Libraries is an initiative that allows library patrons from other parts of th
 == IT Pages ==
 * [[Me Card user manual]]
 * [[ILS preparation for Me Card]]
+* [[Configuration and Property Files]]
 * [[Circulation_preparation_for_Me_Card | ME libraries circulation information]]
 * [[Node Contacts]] 
 * [[Alberta Place Names]]
