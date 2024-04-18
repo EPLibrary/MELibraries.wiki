@@ -192,7 +192,7 @@ Provides users with feed back to the melibraries.ca website in the voice of your
 ```
 
 # polaris.properties
-''' DEPRECATED ''' use **[papi.properties](#papiproperties)** instead.
+**DEPRECATED** See [papi.properties](#papiproperties) instead.
 
 # polaris_sql.properties
 The institutions that are using Polaris SQL for ILS transactions need to have connection and default customer creation settings set in this file.
