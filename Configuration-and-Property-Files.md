@@ -125,6 +125,17 @@ contains canned results for testing the service. The results are JSON formatted.
 </properties>
 ```
 
+# Example (Outage)
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE properties SYSTEM "http://java.sun.com/dtd/properties.dtd">
+<properties>
+	<entry key="return-code">1</entry>
+	<entry key="stdout">We are currently performing system maintenance, please try again later.</entry>
+	<entry key="stderr">Our systems are currently down for maintenance. We expect to be running again at 2:00PM MDT Please contact staff for more information.</entry>
+	<entry key="message-format">symphony-api</entry>
+</properties>
+```
 # sip.properties
  
 Provides SIP settings used when querying server status and user accounts. Please ensure your SIP2 license is installed and the server is operational. It is recommended that you have a dedicated port for metro. See your ILS vendor for details. Symphony users under Unix can take advantage of additional functionality by adjusting their SIP2 configuration for metro.
